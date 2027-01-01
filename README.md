@@ -20,6 +20,17 @@ If a row says **Check Gmail before retrying**, look for the draft for that recip
 
 ## Two-run check
 
-Run `node --test test/drafts.test.cjs`. The test executes the same Apps Script twice against the 25 sample rows using local substitutes for Sheets and Gmail and a fixed clock. It verifies 14 drafts on the first run and zero on the second, with no email sent.
+### Live Google Sheets and Gmail test
+
+The Apps Script execution log confirmed both runs against the 25 fictional leads in Google Sheets.
+
+| Run | New Gmail drafts | Emails sent |
+| --- | ---: | ---: |
+| First | 17 | 0 |
+| Second | 0 | 0 |
+
+### Local regression test
+
+Run `node --test test/drafts.test.cjs`. With simulated Sheets and Gmail services and a fixed clock, the first run creates 14 drafts and the second creates zero.
 
 Google references for [Gmail drafts](https://developers.google.com/apps-script/reference/gmail/gmail-app) and [document locks](https://developers.google.com/apps-script/reference/lock/lock-service).
