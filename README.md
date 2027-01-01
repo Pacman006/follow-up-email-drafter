@@ -2,6 +2,12 @@
 
 Google Apps Script reads the reply status maintained in a Google Sheet and saves personalized follow-ups in Gmail Drafts. You review each draft and decide whether to send it.
 
+## Demo
+
+![Demo showing three fictional Leads rows, the generated Gmail draft to maya.chen@example.com, and the Apps Script second-run log reporting Created 0 Gmail draft(s).](docs/follow-up-demo.png)
+
+The demo recreates the live workflow using sample data. The first run created **17 drafts**, the second created **0**, and **no emails were sent**.
+
 ## Set up and run
 
 1. Import [sample-leads.csv](sample-leads.csv) into a Google Sheet and name the tab `Leads`. Keep the six headers in row 1, in columns A through F. Use Sheets dates or `YYYY-MM-DD` text for `Last contacted`.
